@@ -1,0 +1,9 @@
+{
+  "name": "vtai-zip-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --max-old-space-size=320 server.mjs"
+  }
+}
